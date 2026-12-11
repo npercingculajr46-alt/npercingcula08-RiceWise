@@ -1,0 +1,11 @@
+supplier_id,supplier_name,typical_delivery_days,data_status
+S01,Demo supplier 01,2,synthetic
+S02,Demo supplier 02,3,synthetic
+S03,Demo supplier 03,1,synthetic
+S04,Demo supplier 04,1,synthetic
+S05,Demo supplier 05,4,synthetic
+S06,Demo supplier 06,1,synthetic
+S07,Demo supplier 07,3,synthetic
+S08,Demo supplier 08,3,synthetic
+S09,Demo supplier 09,3,synthetic
+S10,Demo supplier 10,1,synthetic

@@ -1,0 +1,16 @@
+retailer_id,retailer_name,store_size,demand_scale,data_status
+R01,Demo retailer 01,Large,0.74,synthetic
+R02,Demo retailer 02,Large,0.88,synthetic
+R03,Demo retailer 03,Small,0.77,synthetic
+R04,Demo retailer 04,Small,1.23,synthetic
+R05,Demo retailer 05,Large,0.72,synthetic
+R06,Demo retailer 06,Medium,0.68,synthetic
+R07,Demo retailer 07,Small,0.84,synthetic
+R08,Demo retailer 08,Large,1.16,synthetic
+R09,Demo retailer 09,Large,0.82,synthetic
+R10,Demo retailer 10,Large,1.25,synthetic
+R11,Demo retailer 11,Medium,0.84,synthetic
+R12,Demo retailer 12,Large,0.89,synthetic
+R13,Demo retailer 13,Small,1.29,synthetic
+R14,Demo retailer 14,Small,1.24,synthetic
+R15,Demo retailer 15,Medium,0.89,synthetic

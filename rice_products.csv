@@ -1,0 +1,7 @@
+product_id,rice_type,base_price_php_kg,base_daily_demand_kg,data_status
+P01,Regular milled,45,34,synthetic
+P02,Well-milled,50,28,synthetic
+P03,Premium,58,18,synthetic
+P04,Special rice,62,11,synthetic
+P05,Brown rice,65,7,synthetic
+P06,Glutinous rice,60,9,synthetic
